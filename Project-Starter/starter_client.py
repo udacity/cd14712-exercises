@@ -184,7 +184,7 @@ class DataExtractor:
         try:
             response = self.anthropic.messages.create(
                 max_tokens=1024,
-                model='claude-sonnet-4-5-20250929',
+                model='claude-sonnet-5-5',
                 messages=[{'role': 'user', 'content': prompt}]
             )
             
